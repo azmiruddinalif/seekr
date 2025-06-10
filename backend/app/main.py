@@ -8,6 +8,11 @@ import os
 import logging
 from dotenv import load_dotenv
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from app.utils.prompt_builder import (
     get_question_generation_prompt,
     get_answer_evaluation_prompt,
